@@ -1,0 +1,12 @@
+{
+  "regional": {
+    "compressed_bytes": 1076843,
+    "entries": 38000,
+    "priority_entries": 3536
+  },
+  "usda": {
+    "compressed_bytes": 5146776,
+    "entries": 190000,
+    "priority_entries": 526
+  }
+}

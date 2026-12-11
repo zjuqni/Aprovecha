@@ -1,0 +1,21 @@
+Aprovecha — fuentes de los índices de códigos de barras
+
+Regional — datos de los colaboradores de Open Food Facts,
+extraídos de la exportación del 7 de diciembre de 2026.
+Base de datos y extracto regional: ODbL 1.0.
+Contenidos de las fichas: DbCL 1.0.
+https://world.openfoodfacts.org/terms-of-use
+https://opendatacommons.org/licenses/odbl/1-0/
+https://opendatacommons.org/licenses/dbcl/1-0/
+https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz
+
+USDA — FoodData Central, Branded Food Products, abril de 2026.
+Datos de dominio público conforme a CC0 1.0.
+https://fdc.nal.usda.gov/download-datasets/
+https://fdc.nal.usda.gov/api-guide/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Los dos índices se distribuyen por separado en assets/barcodes/.
+Cada TSV gzip contiene GTIN, nombre, marca, contenido del envase
+y URL de foto (si existe). Las fotografías de Open Food Facts
+mantienen la licencia indicada por la fuente.
