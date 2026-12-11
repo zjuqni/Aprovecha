@@ -9,6 +9,8 @@ Aprovecha es una app nativa de Android para llevar el inventario de tu nevera, d
   <img src="docs/aprovecha-v2.6.0.webp" alt="Galería de recetas de Latinoamérica con fotografías y filtro por país" width="250">
 </p>
 
+**[Descargar Aprovecha 2.6.0 para Android](https://github.com/zjuqni/Aprovecha/releases/download/v2.6.0/Aprovecha-2.6.0-ALPHA.apk)**
+
 ## Qué puedes hacer
 
 | En la app | Para qué sirve |
