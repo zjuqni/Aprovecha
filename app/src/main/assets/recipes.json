@@ -223,6 +223,422 @@
         "betabel cocido",
         "betarraga cocida"
       ]
+    },
+    {
+      "id": "chorizo",
+      "name": "Chorizo fresco",
+      "aliases": [
+        "chorizo parrillero"
+      ]
+    },
+    {
+      "id": "perejil",
+      "name": "Perejil"
+    },
+    {
+      "id": "ajo",
+      "name": "Ajo",
+      "aliases": [
+        "dientes de ajo"
+      ]
+    },
+    {
+      "id": "vinagre",
+      "name": "Vinagre"
+    },
+    {
+      "id": "res",
+      "name": "Carne de res",
+      "aliases": [
+        "falda de res",
+        "lomo de res",
+        "bistec de res",
+        "carne vacuna",
+        "carne de ternera"
+      ]
+    },
+    {
+      "id": "pan_rallado",
+      "name": "Pan rallado",
+      "aliases": [
+        "miga de pan rallada"
+      ]
+    },
+    {
+      "id": "almidon_yuca",
+      "name": "Almidón de yuca",
+      "aliases": [
+        "fécula de mandioca",
+        "tapioca",
+        "polvilho",
+        "almidón de mandioca"
+      ]
+    },
+    {
+      "id": "aceite",
+      "name": "Aceite vegetal",
+      "aliases": [
+        "aceite de cocina",
+        "aceite de girasol"
+      ]
+    },
+    {
+      "id": "carne_molida",
+      "name": "Carne molida de res",
+      "aliases": [
+        "carne molida",
+        "carne picada de res"
+      ]
+    },
+    {
+      "id": "albahaca",
+      "name": "Albahaca"
+    },
+    {
+      "id": "aceitunas",
+      "name": "Aceitunas",
+      "aliases": [
+        "olivas"
+      ]
+    },
+    {
+      "id": "pollo",
+      "name": "Pollo",
+      "aliases": [
+        "muslos de pollo",
+        "pechuga de pollo"
+      ]
+    },
+    {
+      "id": "mazorca",
+      "name": "Mazorca de maíz",
+      "aliases": [
+        "mazorca de choclo",
+        "elote entero",
+        "mazorca"
+      ]
+    },
+    {
+      "id": "guascas",
+      "name": "Guascas"
+    },
+    {
+      "id": "crema",
+      "name": "Crema de leche",
+      "aliases": [
+        "crema ácida",
+        "nata",
+        "sour cream"
+      ]
+    },
+    {
+      "id": "alcaparras",
+      "name": "Alcaparras"
+    },
+    {
+      "id": "frijol_negro_cocido",
+      "name": "Frijol negro cocido",
+      "aliases": [
+        "frijoles negros cocidos",
+        "frijoles negros en lata"
+      ]
+    },
+    {
+      "id": "cilantro",
+      "name": "Cilantro",
+      "aliases": [
+        "culantro de hoja redonda",
+        "coriandro fresco"
+      ]
+    },
+    {
+      "id": "lizano",
+      "name": "Salsa Lizano"
+    },
+    {
+      "id": "mantequilla",
+      "name": "Mantequilla"
+    },
+    {
+      "id": "queso_freir",
+      "name": "Queso para freír",
+      "aliases": [
+        "queso de freír",
+        "queso blanco para freír"
+      ]
+    },
+    {
+      "id": "salami",
+      "name": "Salami dominicano",
+      "aliases": [
+        "salami"
+      ]
+    },
+    {
+      "id": "albacora",
+      "name": "Albacora fresca",
+      "aliases": [
+        "bonito fresco",
+        "atún fresco"
+      ]
+    },
+    {
+      "id": "yuca",
+      "name": "Yuca dulce",
+      "aliases": [
+        "mandioca dulce",
+        "yuca",
+        "casava"
+      ]
+    },
+    {
+      "id": "limon",
+      "name": "Limón",
+      "aliases": [
+        "limones",
+        "lima ácida"
+      ]
+    },
+    {
+      "id": "harina_maiz",
+      "name": "Harina de maíz precocida",
+      "aliases": [
+        "masa harina",
+        "harina de maíz para arepas",
+        "harina de maíz nixtamalizada"
+      ]
+    },
+    {
+      "id": "frijol_rojo_cocido",
+      "name": "Frijol rojo cocido",
+      "aliases": [
+        "frijoles rojos cocidos",
+        "frijol rojo en lata",
+        "frijoles rojos refritos"
+      ]
+    },
+    {
+      "id": "repollo",
+      "name": "Repollo",
+      "aliases": [
+        "col blanca"
+      ]
+    },
+    {
+      "id": "pepitoria",
+      "name": "Pepitoria",
+      "aliases": [
+        "semillas de calabaza",
+        "pepitas de calabaza"
+      ]
+    },
+    {
+      "id": "ajonjoli",
+      "name": "Ajonjolí",
+      "aliases": [
+        "sésamo",
+        "semillas de sésamo"
+      ]
+    },
+    {
+      "id": "chile_seco",
+      "name": "Chile seco",
+      "aliases": [
+        "chile guaque",
+        "chile pasa"
+      ]
+    },
+    {
+      "id": "ejotes",
+      "name": "Ejotes",
+      "aliases": [
+        "vainitas",
+        "judías verdes"
+      ]
+    },
+    {
+      "id": "calabaza",
+      "name": "Calabaza",
+      "aliases": [
+        "zapallo",
+        "auyama",
+        "ahuyama",
+        "joumou"
+      ]
+    },
+    {
+      "id": "tortilla_trigo",
+      "name": "Tortilla de harina de trigo",
+      "aliases": [
+        "tortillas de trigo",
+        "tortilla de harina"
+      ]
+    },
+    {
+      "id": "tortilla_maiz",
+      "name": "Tortilla de maíz",
+      "aliases": [
+        "tortillas de maíz"
+      ]
+    },
+    {
+      "id": "tomatillo",
+      "name": "Tomatillo",
+      "aliases": [
+        "tomate de cáscara",
+        "tomate verde mexicano"
+      ]
+    },
+    {
+      "id": "chile_fresco",
+      "name": "Chile fresco",
+      "aliases": [
+        "ají fresco",
+        "serrano",
+        "habanero"
+      ]
+    },
+    {
+      "id": "chicharron",
+      "name": "Chicharrón de cerdo",
+      "aliases": [
+        "chicharrón"
+      ]
+    },
+    {
+      "id": "leche_coco",
+      "name": "Leche de coco"
+    },
+    {
+      "id": "pescado",
+      "name": "Pescado blanco",
+      "aliases": [
+        "filete de pescado",
+        "corvina",
+        "pargo"
+      ]
+    },
+    {
+      "id": "harina_maiz_amarillo",
+      "name": "Harina de maíz amarilla",
+      "aliases": [
+        "harina de maíz paraguaya",
+        "harina de maíz fina"
+      ]
+    },
+    {
+      "id": "salsa_soya",
+      "name": "Salsa de soya",
+      "aliases": [
+        "salsa de soja",
+        "sillao"
+      ]
+    },
+    {
+      "id": "aji_amarillo",
+      "name": "Ají amarillo",
+      "aliases": [
+        "ají amarillo peruano"
+      ]
+    },
+    {
+      "id": "jamon",
+      "name": "Jamón cocido",
+      "aliases": [
+        "jamón",
+        "jamón york"
+      ]
+    },
+    {
+      "id": "lechuga",
+      "name": "Lechuga"
+    },
+    {
+      "id": "mayonesa",
+      "name": "Mayonesa"
+    },
+    {
+      "id": "harina_trigo",
+      "name": "Harina de trigo"
+    },
+    {
+      "id": "polvo_hornear",
+      "name": "Polvo de hornear",
+      "aliases": [
+        "levadura química",
+        "polvo para hornear"
+      ]
+    },
+    {
+      "id": "cassareep",
+      "name": "Cassareep preparado",
+      "aliases": [
+        "casareep",
+        "extracto de yuca preparado"
+      ]
+    },
+    {
+      "id": "naranja",
+      "name": "Naranja",
+      "aliases": [
+        "naranjas"
+      ]
+    },
+    {
+      "id": "canela",
+      "name": "Canela en rama",
+      "aliases": [
+        "canela"
+      ]
+    },
+    {
+      "id": "clavo",
+      "name": "Clavo de olor",
+      "aliases": [
+        "clavos de olor"
+      ]
+    },
+    {
+      "id": "azucar_morena",
+      "name": "Azúcar morena",
+      "aliases": [
+        "azúcar mascabado"
+      ]
+    },
+    {
+      "id": "pomtajer",
+      "name": "Pomtajer rallado",
+      "aliases": [
+        "tayer",
+        "malanga para pom",
+        "pomtayer"
+      ]
+    },
+    {
+      "id": "gandules",
+      "name": "Gandules cocidos",
+      "aliases": [
+        "gandules en lata",
+        "guandú cocido",
+        "guandules cocidos"
+      ]
+    },
+    {
+      "id": "sofrito",
+      "name": "Sofrito puertorriqueño",
+      "aliases": [
+        "recaito",
+        "sofrito preparado"
+      ]
+    },
+    {
+      "id": "achiote",
+      "name": "Achiote en semilla",
+      "aliases": [
+        "annatto",
+        "onoto",
+        "semillas de achiote"
+      ]
     }
   ],
   "recipes": [
@@ -1253,6 +1669,1229 @@
       "summary": "Tortillas de papa doradas por fuera y rellenas de queso.",
       "tip": "Espera a que se forme la costra antes de darles la vuelta.",
       "country": "EC"
+    },
+    {
+      "id": "choripan",
+      "name": "Choripán con chimichurri",
+      "minutes": 25,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "chorizo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "pan",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "perejil",
+          "quantity": "15",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "6",
+          "unit": "G"
+        },
+        {
+          "ingredient": "vinagre",
+          "quantity": "15",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Pica el perejil y el ajo. Mézclalos con el vinagre, un poco de orégano y dos cucharadas de aceite. Deja reposar mientras preparas el chorizo.",
+        "Cocina los chorizos a fuego moderado, girándolos hasta que se doren por todos lados y estén completamente cocidos.",
+        "Abre los panes, tuesta su interior y rellénalos con el chorizo abierto a lo largo. Añade el chimichurri."
+      ],
+      "category": "MAIN",
+      "summary": "Chorizo dorado en pan crujiente con chimichurri de perejil y ajo.",
+      "tip": "El pan del día anterior recupera el crujiente con unos minutos sobre la plancha.",
+      "country": "AR"
+    },
+    {
+      "id": "silpancho",
+      "name": "Silpancho cochabambino",
+      "minutes": 55,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "res",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pan_rallado",
+          "quantity": "65",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arroz",
+          "quantity": "130",
+          "unit": "G"
+        },
+        {
+          "ingredient": "papa",
+          "quantity": "340",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "180",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "65",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece el arroz. Pela y hierve las papas, córtalas en rodajas y dóralas por ambos lados en una sartén.",
+        "Divide la carne en porciones, salpimienta y aplástalas entre capas de pan rallado hasta formar discos finos. Fríelos por ambos lados hasta que estén cocidos.",
+        "Fríe los huevos. Pica tomate y cebolla, y alíñalos con sal y un chorrito de vinagre o limón.",
+        "Sirve el arroz y las papas como base, coloca la carne y el huevo encima y termina con la ensalada."
+      ],
+      "category": "MAIN",
+      "summary": "Arroz y papas bajo un filete fino y crujiente, con huevo y una ensalada fresca de tomate.",
+      "tip": "Presiona el pan rallado contra la carne para que se adhiera al aplanarla.",
+      "country": "BO"
+    },
+    {
+      "id": "pao-de-queijo",
+      "name": "Pão de queijo",
+      "minutes": 45,
+      "servings": 6,
+      "requirements": [
+        {
+          "ingredient": "almidon_yuca",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "125",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "135",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "aceite",
+          "quantity": "55",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Calienta la leche y el aceite con una pizca de sal. Viértelos sobre el almidón y mezcla con una cuchara para escaldarlo.",
+        "Deja entibiar antes de añadir el huevo y el queso rallado. Mezcla hasta que no queden porciones secas.",
+        "Con las manos ligeramente aceitadas, forma doce bolitas. Hornéalas separadas a 190 °C hasta que se hinchen y doren, unos 20–25 minutos."
+      ],
+      "category": "SIDES",
+      "summary": "Panecillos brasileños de almidón de yuca y queso, dorados por fuera y elásticos por dentro.",
+      "tip": "El queso curado aporta más sabor. Si es muy salado, reduce la sal de la leche.",
+      "country": "BR"
+    },
+    {
+      "id": "pastel-de-choclo",
+      "name": "Pastel de choclo chileno",
+      "minutes": 80,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "maiz",
+          "quantity": "650",
+          "unit": "G"
+        },
+        {
+          "ingredient": "carne_molida",
+          "quantity": "400",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "270",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "100",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "albahaca",
+          "quantity": "8",
+          "unit": "G"
+        },
+        {
+          "ingredient": "aceitunas",
+          "quantity": "35",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece los huevos. Cocina la cebolla picada a fuego bajo con aceite y sal hasta ablandarla. Agrega la carne, un poco de comino y pimentón, y cocina el pino.",
+        "Tritura el choclo con la leche y la albahaca. Cocina la mezcla a fuego bajo removiendo hasta que espese.",
+        "Pon el pino en una fuente. Reparte los huevos cortados y las aceitunas. Cubre con la pasta de choclo.",
+        "Hornea a 200 °C durante 25–30 minutos, hasta dorar la cubierta. Reposa cinco minutos antes de servir."
+      ],
+      "category": "MAIN",
+      "summary": "Pastel de horno con pino de carne, huevo duro y una cubierta dulce de choclo con albahaca.",
+      "tip": "Reserva algunos granos enteros de choclo para mezclarlos al final con la cubierta.",
+      "country": "CL"
+    },
+    {
+      "id": "ajiaco-bogotano",
+      "name": "Ajiaco bogotano",
+      "minutes": 85,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "pollo",
+          "quantity": "600",
+          "unit": "G"
+        },
+        {
+          "ingredient": "papa",
+          "quantity": "840",
+          "unit": "G"
+        },
+        {
+          "ingredient": "mazorca",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "guascas",
+          "quantity": "8",
+          "unit": "G"
+        },
+        {
+          "ingredient": "crema",
+          "quantity": "90",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "alcaparras",
+          "quantity": "30",
+          "unit": "G"
+        },
+        {
+          "ingredient": "aguacate",
+          "quantity": "200",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cocina el pollo y la mazorca en 1,7 litros de agua con sal. Retira el pollo cuando esté cocido y desmenúzalo.",
+        "Añade las papas en rodajas y cocina hasta que las más harinosas se deshagan. Incorpora las guascas hacia el final y devuelve el pollo a la olla.",
+        "Sirve cada tazón con mazorca, alcaparras, crema y aguacate. Ajusta la sal al final."
+      ],
+      "category": "MAIN",
+      "summary": "Sopa de pollo con papas, mazorca y guascas, servida con crema y alcaparras.",
+      "tip": "Mezcla papa criolla, sabanera y pastusa si las encuentras. Parte en láminas finas la más harinosa para espesar el caldo.",
+      "country": "CO"
+    },
+    {
+      "id": "gallo-pinto-cr",
+      "name": "Gallo pinto costarricense",
+      "minutes": 25,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "arroz_cocido",
+          "quantity": "450",
+          "unit": "G"
+        },
+        {
+          "ingredient": "frijol_negro_cocido",
+          "quantity": "300",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "80",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pimiento",
+          "quantity": "80",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cilantro",
+          "quantity": "12",
+          "unit": "G"
+        },
+        {
+          "ingredient": "lizano",
+          "quantity": "30",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Sofríe la cebolla y el chile dulce picados en un poco de aceite hasta que estén tiernos.",
+        "Agrega los frijoles con un chorrito de su caldo y la salsa Lizano. Cocina unos minutos hasta concentrar el sabor.",
+        "Incorpora el arroz y remueve hasta calentarlo completamente y que quede suelto. Termina con culantro fresco picado."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Arroz y frijoles negros salteados con chile dulce, culantro y salsa Lizano.",
+      "tip": "El arroz cocido del día anterior funciona bien si se enfrió pronto y permaneció refrigerado.",
+      "country": "CR"
+    },
+    {
+      "id": "ropa-vieja",
+      "name": "Ropa vieja cubana",
+      "minutes": 130,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "res",
+          "quantity": "700",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "175",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pimiento",
+          "quantity": "170",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "360",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "12",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece la carne en agua con sal hasta que se pueda separar con un tenedor, entre 80 y 100 minutos según el corte. Desmenúzala y reserva el caldo.",
+        "Sofríe cebolla, ajo y pimiento en tiras. Añade el tomate picado, una pizca de comino y orégano y cocina hasta formar una salsa.",
+        "Agrega la carne y un poco del caldo reservado. Cocina destapado a fuego medio hasta que la salsa se adhiera a las hebras."
+      ],
+      "category": "MAIN",
+      "summary": "Carne desmechada en un sofrito de tomate, pimiento y cebolla.",
+      "tip": "Usa falda o un corte para guisar que se deshilache bien. Sirve con arroz si ya tienes preparado.",
+      "country": "CU"
+    },
+    {
+      "id": "mangu",
+      "name": "Mangú con cebolla y acompañantes",
+      "minutes": 35,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "verde",
+          "quantity": "600",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "130",
+          "unit": "G"
+        },
+        {
+          "ingredient": "vinagre",
+          "quantity": "30",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "mantequilla",
+          "quantity": "35",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso_freir",
+          "quantity": "180",
+          "unit": "G"
+        },
+        {
+          "ingredient": "salami",
+          "quantity": "150",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "3",
+          "unit": "UNIT"
+        }
+      ],
+      "steps": [
+        "Pela y trocea los plátanos. Hiérvelos en agua con sal hasta que se puedan aplastar y reserva un poco del líquido.",
+        "Corta la cebolla en aros y saltéala con aceite y vinagre hasta que se ablande, sin dejarla deshacerse.",
+        "Machaca el plátano caliente con mantequilla y un poco de su agua hasta obtener un puré suave.",
+        "Dora el queso y el salami, y fríe los huevos. Sirve con el mangú y la cebolla encima."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Puré dominicano de plátano verde con cebolla avinagrada, queso, salami y huevo.",
+      "tip": "Incorpora el agua por cucharadas. La textura se espesa en el plato conforme se enfría.",
+      "country": "DO"
+    },
+    {
+      "id": "encebollado",
+      "name": "Encebollado de albacora",
+      "minutes": 60,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "albacora",
+          "quantity": "600",
+          "unit": "G"
+        },
+        {
+          "ingredient": "yuca",
+          "quantity": "500",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "210",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "320",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cilantro",
+          "quantity": "18",
+          "unit": "G"
+        },
+        {
+          "ingredient": "limon",
+          "quantity": "90",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "8",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cocina la yuca pelada en agua hasta que esté tierna. Quítale las fibras del centro y córtala en trozos.",
+        "Hierve el tomate, parte de la cebolla y el ajo con agua, una pizca de comino, ají en polvo y sal. Licúa este fondo y devuélvelo a la olla.",
+        "Cuece la albacora en el fondo a hervor suave. Retírala, sepárala en lascas y vuelve a ponerla con la yuca y el cilantro.",
+        "Corta el resto de la cebolla en tiras finas. Mézclala con el limón y sal y ponla sobre el caldo al servir."
+      ],
+      "category": "MAIN",
+      "summary": "Caldo ecuatoriano de pescado y yuca con una ensalada de cebolla morada y limón.",
+      "tip": "Cocina el pescado a fuego moderado para mantener las lascas enteras al servir.",
+      "country": "EC"
+    },
+    {
+      "id": "pupusas",
+      "name": "Pupusas de frijol y queso",
+      "minutes": 50,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "harina_maiz",
+          "quantity": "300",
+          "unit": "G"
+        },
+        {
+          "ingredient": "frijol_rojo_cocido",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "200",
+          "unit": "G"
+        },
+        {
+          "ingredient": "repollo",
+          "quantity": "240",
+          "unit": "G"
+        },
+        {
+          "ingredient": "zanahoria",
+          "quantity": "70",
+          "unit": "G"
+        },
+        {
+          "ingredient": "vinagre",
+          "quantity": "50",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Corta el repollo y la zanahoria en tiras finas. Pásalos por agua hirviendo un minuto, escurre y mezcla con vinagre, sal, orégano y un poquito de agua.",
+        "Machaca los frijoles y sofríelos unos minutos para que el relleno pierda humedad. Ralla el queso.",
+        "Mezcla la harina de maíz con agua tibia y sal hasta obtener una masa suave. Divide en ocho bolas, rellena con frijol y queso y aplana sin romper la masa.",
+        "Dora las pupusas en un comal por ambos lados. Sirve con el curtido escurrido."
+      ],
+      "category": "MAIN",
+      "summary": "Tortillas gruesas de maíz rellenas, con curtido de repollo y zanahoria.",
+      "tip": "Mantén las manos húmedas al cerrar las pupusas y añade agua a la masa si los bordes empiezan a agrietarse.",
+      "country": "SV"
+    },
+    {
+      "id": "pepian",
+      "name": "Pepián guatemalteco de pollo",
+      "minutes": 85,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "pollo",
+          "quantity": "680",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "380",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "140",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pepitoria",
+          "quantity": "45",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajonjoli",
+          "quantity": "25",
+          "unit": "G"
+        },
+        {
+          "ingredient": "chile_seco",
+          "quantity": "18",
+          "unit": "G"
+        },
+        {
+          "ingredient": "papa",
+          "quantity": "360",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ejotes",
+          "quantity": "150",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "10",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece el pollo con agua y sal. Agrega la papa y los ejotes hacia el final, y guarda parte del caldo.",
+        "Asa el tomate, la cebolla y el ajo en un comal. Tuesta por separado los chiles desvenados, la pepitoria y el ajonjolí.",
+        "Licúa lo tostado con un poco del caldo hasta obtener un recado espeso. Pásalo a una olla y hierve a fuego bajo unos minutos.",
+        "Incorpora el pollo y las verduras. Cocina a fuego suave hasta que se integren los sabores y ajusta la sal."
+      ],
+      "category": "MAIN",
+      "summary": "Guiso de pollo y verduras en un recado de tomate, chiles secos, pepitoria y ajonjolí tostados.",
+      "tip": "Usa chiles guaque y pasa si los encuentras. Retira las semillas y tuéstalos brevemente para evitar amargor.",
+      "country": "GT"
+    },
+    {
+      "id": "soup-joumou",
+      "name": "Sopa joumou haitiana",
+      "minutes": 110,
+      "servings": 5,
+      "requirements": [
+        {
+          "ingredient": "calabaza",
+          "quantity": "650",
+          "unit": "G"
+        },
+        {
+          "ingredient": "res",
+          "quantity": "450",
+          "unit": "G"
+        },
+        {
+          "ingredient": "zanahoria",
+          "quantity": "170",
+          "unit": "G"
+        },
+        {
+          "ingredient": "papa",
+          "quantity": "320",
+          "unit": "G"
+        },
+        {
+          "ingredient": "repollo",
+          "quantity": "190",
+          "unit": "G"
+        },
+        {
+          "ingredient": "verde",
+          "quantity": "180",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pasta",
+          "quantity": "95",
+          "unit": "G"
+        },
+        {
+          "ingredient": "limon",
+          "quantity": "65",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "130",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "12",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Sazona la carne en trozos con ajo, limón, sal y pimienta. Dórala con la cebolla y cuécela en agua hasta que se ablande.",
+        "Añade la calabaza pelada. Cuando esté tierna, tritúrala con parte del caldo y vuelve a incorporarla.",
+        "Añade la zanahoria, la papa y el plátano en trozos. Cuando estén casi tiernos, agrega el repollo y la pasta y termina la cocción.",
+        "Prueba el caldo y ajusta sal y limón al servir."
+      ],
+      "category": "MAIN",
+      "summary": "Sopa de calabaza con carne, vegetales, plátano y pasta.",
+      "tip": "Agrega la pasta hacia el final para que conserve su textura.",
+      "country": "HT"
+    },
+    {
+      "id": "baleadas",
+      "name": "Baleadas hondureñas",
+      "minutes": 25,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "tortilla_trigo",
+          "quantity": "3",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "frijol_rojo_cocido",
+          "quantity": "300",
+          "unit": "G"
+        },
+        {
+          "ingredient": "crema",
+          "quantity": "90",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "100",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Machaca los frijoles con un poco de su caldo. Refríelos en una sartén con aceite hasta obtener una pasta untable.",
+        "Calienta las tortillas de harina por ambos lados y mantenlas envueltas en un paño limpio.",
+        "Unta los frijoles sobre la mitad de cada tortilla. Añade crema y queso rallado. Dobla y sirve caliente."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Tortillas de harina dobladas con frijoles molidos, queso rallado y crema.",
+      "tip": "Pasa las tortillas brevemente por la sartén para que se ablanden sin volverse quebradizas.",
+      "country": "HN"
+    },
+    {
+      "id": "chilaquiles",
+      "name": "Chilaquiles verdes",
+      "minutes": 35,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "tortilla_maiz",
+          "quantity": "9",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "tomatillo",
+          "quantity": "480",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "95",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "6",
+          "unit": "G"
+        },
+        {
+          "ingredient": "chile_fresco",
+          "quantity": "12",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cilantro",
+          "quantity": "12",
+          "unit": "G"
+        },
+        {
+          "ingredient": "crema",
+          "quantity": "80",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "95",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta las tortillas en triángulos y hornéalas con una capa ligera de aceite hasta que estén crujientes.",
+        "Cuece los tomatillos sin cáscara y el chile en agua hasta que cambien de color. Licúa con ajo, cilantro, cebolla y una pizca de sal.",
+        "Hierve la salsa unos minutos, incorpora los totopos y mézclalos brevemente. Sirve con crema, queso desmoronado y cebolla."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Totopos con salsa verde de tomatillo, crema, queso y cebolla.",
+      "tip": "Baña los totopos justo antes de servir para que parte de ellos conserve el crujiente.",
+      "country": "MX"
+    },
+    {
+      "id": "vigoron-ni",
+      "name": "Vigorón nicaragüense",
+      "minutes": 45,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "yuca",
+          "quantity": "600",
+          "unit": "G"
+        },
+        {
+          "ingredient": "chicharron",
+          "quantity": "240",
+          "unit": "G"
+        },
+        {
+          "ingredient": "repollo",
+          "quantity": "220",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "150",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "60",
+          "unit": "G"
+        },
+        {
+          "ingredient": "vinagre",
+          "quantity": "35",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Pela y trocea la yuca. Cuécela en abundante agua con sal hasta que esté tierna, escúrrela y retira la fibra central.",
+        "Corta el repollo, el tomate y la cebolla en tiras. Aliña con vinagre y sal y deja que se asiente mientras se cuece la yuca.",
+        "Sirve la yuca caliente con la ensalada por encima y los trozos de chicharrón al final."
+      ],
+      "category": "MAIN",
+      "summary": "Yuca cocida con chicharrón y ensalada ácida de repollo y tomate.",
+      "tip": "Agrega el chicharrón en el último momento para conservar el crujiente.",
+      "country": "NI"
+    },
+    {
+      "id": "arroz-con-coco-pa",
+      "name": "Arroz con coco, pescado y patacones",
+      "minutes": 55,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "arroz",
+          "quantity": "300",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche_coco",
+          "quantity": "350",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "pescado",
+          "quantity": "640",
+          "unit": "G"
+        },
+        {
+          "ingredient": "verde",
+          "quantity": "500",
+          "unit": "G"
+        },
+        {
+          "ingredient": "limon",
+          "quantity": "90",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "10",
+          "unit": "G"
+        },
+        {
+          "ingredient": "harina_trigo",
+          "quantity": "45",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Enjuaga el arroz. Hierve la leche de coco con una taza de agua y sal, añade el arroz y cocina tapado a fuego bajo hasta que esté tierno.",
+        "Sazona el pescado con limón, ajo y sal. Sécalo ligeramente, pásalo por harina y dóralo en una sartén por ambos lados hasta que esté completamente cocido.",
+        "Pela el plátano verde y córtalo en discos gruesos. Fríelos hasta que ablanden, aplástalos y vuelve a freírlos hasta dorar.",
+        "Sirve el pescado caliente con el arroz esponjado, los patacones y limón."
+      ],
+      "category": "MAIN",
+      "summary": "Arroz cocido en leche de coco con pescado dorado y patacones crujientes.",
+      "tip": "Aplasta los patacones mientras todavía están calientes para que no se quiebren.",
+      "country": "PA"
+    },
+    {
+      "id": "sopa-paraguaya",
+      "name": "Sopa paraguaya",
+      "minutes": 60,
+      "servings": 5,
+      "requirements": [
+        {
+          "ingredient": "harina_maiz_amarillo",
+          "quantity": "300",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "3",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "370",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "240",
+          "unit": "G"
+        },
+        {
+          "ingredient": "mantequilla",
+          "quantity": "50",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cocina la cebolla picada en mantequilla hasta que esté transparente. Deja entibiar.",
+        "Bate los huevos con la leche y una pizca de sal. Incorpora harina de maíz, cebolla y queso desmenuzado.",
+        "Pasa la mezcla a una fuente engrasada y hornea a 180 °C entre 35 y 45 minutos, hasta que el centro esté firme y la superficie dorada."
+      ],
+      "category": "SIDES",
+      "summary": "Pastel salado de harina de maíz, cebolla y queso, con la superficie bien dorada.",
+      "tip": "Deja reposar diez minutos antes de cortar para que las porciones sostengan su forma.",
+      "country": "PY"
+    },
+    {
+      "id": "lomo-saltado",
+      "name": "Lomo saltado peruano",
+      "minutes": 45,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "res",
+          "quantity": "450",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "200",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "280",
+          "unit": "G"
+        },
+        {
+          "ingredient": "papa",
+          "quantity": "420",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arroz",
+          "quantity": "180",
+          "unit": "G"
+        },
+        {
+          "ingredient": "salsa_soya",
+          "quantity": "40",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "vinagre",
+          "quantity": "20",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "aji_amarillo",
+          "quantity": "25",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cilantro",
+          "quantity": "12",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece el arroz y prepara las papas en bastones, fritas u horneadas hasta que estén doradas.",
+        "Corta la carne en tiras y séllala en una sartén muy caliente, en tandas. Reserva mientras salteas la cebolla y el ají.",
+        "Agrega el tomate en gajos y devuelve la carne. Incorpora sillao y vinagre y saltea brevemente a fuego alto.",
+        "Sirve con arroz y papas. Termina con cilantro picado."
+      ],
+      "category": "MAIN",
+      "summary": "Salteado de res, cebolla y tomate con sillao, papas fritas y arroz.",
+      "tip": "Saltea la carne en tandas pequeñas para que la sartén conserve el calor.",
+      "country": "PE"
+    },
+    {
+      "id": "chivito",
+      "name": "Chivito uruguayo al pan",
+      "minutes": 35,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "res",
+          "quantity": "290",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pan",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "jamon",
+          "quantity": "80",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "140",
+          "unit": "G"
+        },
+        {
+          "ingredient": "lechuga",
+          "quantity": "55",
+          "unit": "G"
+        },
+        {
+          "ingredient": "mayonesa",
+          "quantity": "30",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta la carne en filetes finos y cocínalos en la plancha. Pon el jamón y el queso encima al terminar para que este se funda.",
+        "Fríe los huevos y tuesta el interior de los panes. Lava la lechuga y corta el tomate.",
+        "Unta el pan con mayonesa y arma cada chivito con lechuga, tomate, carne, jamón, queso y huevo."
+      ],
+      "category": "MAIN",
+      "summary": "Sándwich caliente de carne, jamón y queso con huevo, lechuga y tomate.",
+      "tip": "Una tapa sobre la plancha unos segundos ayuda a fundir el queso sin secar la carne.",
+      "country": "UY"
+    },
+    {
+      "id": "cachapas",
+      "name": "Cachapas con queso de mano",
+      "minutes": 30,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "maiz",
+          "quantity": "440",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "70",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "harina_maiz",
+          "quantity": "30",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "180",
+          "unit": "G"
+        },
+        {
+          "ingredient": "mantequilla",
+          "quantity": "20",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Tritura el maíz con la leche y el huevo, dejando algo de textura. Mezcla con la harina de maíz y sal. Reposa unos minutos.",
+        "Engrasa una plancha y vierte porciones de masa. Cocina a fuego medio hasta que hagan borde, voltea y dora el otro lado.",
+        "Añade el queso de mano o uno fresco que funda, dobla y sirve con un poco de mantequilla."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Tortitas de maíz tierno dobladas sobre queso fresco.",
+      "tip": "Si el maíz suelta mucha agua, agrega harina de maíz de a poco hasta poder extender la masa con una cuchara.",
+      "country": "VE"
+    },
+    {
+      "id": "fry-jacks",
+      "name": "Fry jacks beliceños",
+      "minutes": 40,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "harina_trigo",
+          "quantity": "310",
+          "unit": "G"
+        },
+        {
+          "ingredient": "polvo_hornear",
+          "quantity": "8",
+          "unit": "G"
+        },
+        {
+          "ingredient": "aceite",
+          "quantity": "350",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Mezcla la harina, el polvo de hornear y una pizca de sal. Agrega una cucharada de aceite y agua tibia poco a poco hasta conseguir una masa suave.",
+        "Divide en bolas y deja reposar cubiertas 15 minutos. Estira en discos y divide cada uno en triángulos.",
+        "Fríe pocas piezas por tanda en aceite caliente hasta que se inflen y doren por ambos lados. Escurre y sirve."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Pan de masa frita e inflada, habitual en el desayuno de Belice.",
+      "tip": "Los fry jacks se comen recién hechos y se pueden acompañar con huevos y frijoles que ya tengas listos.",
+      "country": "BZ"
+    },
+    {
+      "id": "pepperpot-guyana",
+      "name": "Pepperpot guyanés",
+      "minutes": 190,
+      "servings": 5,
+      "requirements": [
+        {
+          "ingredient": "res",
+          "quantity": "1050",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cassareep",
+          "quantity": "120",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "150",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "15",
+          "unit": "G"
+        },
+        {
+          "ingredient": "naranja",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "canela",
+          "quantity": "5",
+          "unit": "G"
+        },
+        {
+          "ingredient": "clavo",
+          "quantity": "3",
+          "unit": "G"
+        },
+        {
+          "ingredient": "azucar_morena",
+          "quantity": "25",
+          "unit": "G"
+        },
+        {
+          "ingredient": "chile_fresco",
+          "quantity": "12",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Sazona la carne, dórala por tandas y vuelve a ponerla en la olla con la cebolla y el ajo.",
+        "Agrega cassareep, azúcar, chile, canela, clavo y una tira de cáscara de naranja sin la parte blanca. Añade agua suficiente para cubrir apenas la carne.",
+        "Cuece con la olla tapada a fuego bajo hasta que la carne esté muy tierna. Destapa al final si la salsa necesita concentrarse y retira las especias enteras."
+      ],
+      "category": "MAIN",
+      "summary": "Guiso de res cocinado lentamente con cassareep, especias y cáscara de naranja.",
+      "tip": "Usa cassareep preparado comercialmente. Sirve la salsa espesa sobre la carne, con pan si lo tienes.",
+      "country": "GY"
+    },
+    {
+      "id": "pom-surinam",
+      "name": "Pom surinamés de pollo",
+      "minutes": 135,
+      "servings": 5,
+      "requirements": [
+        {
+          "ingredient": "pomtajer",
+          "quantity": "1000",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pollo",
+          "quantity": "680",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "150",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "230",
+          "unit": "G"
+        },
+        {
+          "ingredient": "naranja",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "limon",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "mantequilla",
+          "quantity": "55",
+          "unit": "G"
+        },
+        {
+          "ingredient": "ajo",
+          "quantity": "10",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Dora el pollo con mantequilla, cebolla y ajo. Agrega tomate picado, sal, pimienta y algo de agua. Cocina hasta que el pollo esté cocido y reserva su salsa.",
+        "Mezcla el pomtajer rallado descongelado con el jugo de naranja y limón y un poco del jugo del guiso. Prueba el punto de sal de la salsa antes de incorporarla.",
+        "Pon una capa de pomtajer en una fuente, reparte el pollo con parte de su jugo y cubre con el resto de la mezcla.",
+        "Hornea a 180 °C entre 75 y 90 minutos, hasta que el relleno esté muy caliente y la cubierta dorada y firme."
+      ],
+      "category": "MAIN",
+      "summary": "Pastel horneado de pomtajer con pollo guisado y un toque de cítricos.",
+      "tip": "El pomtajer rallado se vende congelado. Déjalo descongelar en el refrigerador antes de preparar el pastel.",
+      "country": "SR"
+    },
+    {
+      "id": "arroz-con-gandules",
+      "name": "Arroz con gandules",
+      "minutes": 50,
+      "servings": 4,
+      "requirements": [
+        {
+          "ingredient": "arroz",
+          "quantity": "360",
+          "unit": "G"
+        },
+        {
+          "ingredient": "gandules",
+          "quantity": "320",
+          "unit": "G"
+        },
+        {
+          "ingredient": "sofrito",
+          "quantity": "90",
+          "unit": "G"
+        },
+        {
+          "ingredient": "aceitunas",
+          "quantity": "55",
+          "unit": "G"
+        },
+        {
+          "ingredient": "achiote",
+          "quantity": "5",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "120",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Fríe el achiote en aceite hasta que lo tiña y retíralo. Sofríe en ese aceite el sofrito y el tomate picado.",
+        "Incorpora los gandules, las aceitunas y el arroz, y mezcla para cubrir los granos. Agrega agua o caldo caliente y ajusta la sal.",
+        "Deja que hierva hasta que el líquido baje al nivel del arroz. Tapa y cocina a fuego bajo hasta que el grano esté tierno. Reposa antes de soltarlo."
+      ],
+      "category": "MAIN",
+      "summary": "Arroz puertorriqueño con gandules, sofrito, aceitunas y achiote.",
+      "tip": "Destapa solo al final de la cocción para que el arroz conserve el vapor.",
+      "country": "PR"
     }
   ]
 }

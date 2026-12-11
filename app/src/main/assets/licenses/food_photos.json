@@ -244,5 +244,293 @@
     "assets": [
       "foto_portada.webp"
     ]
+  },
+  {
+    "id": "choripan",
+    "label": "Choripán con chimichurri",
+    "name": "Choripan.jpg",
+    "author": "SimpleFoodie",
+    "source": "https://commons.wikimedia.org/wiki/File:Choripan.jpg",
+    "license": "Dominio público",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "assets": [
+      "foto_choripan.webp"
+    ]
+  },
+  {
+    "id": "silpancho",
+    "label": "Silpancho cochabambino",
+    "name": "Silpancho cochalo.jpg",
+    "author": "Mashi Rosas",
+    "source": "https://commons.wikimedia.org/wiki/File:Silpancho_cochalo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_silpancho.webp"
+    ]
+  },
+  {
+    "id": "pao-de-queijo",
+    "label": "Pão de queijo",
+    "name": "Cheesebread.jpg",
+    "author": "Murilo manzini",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_pao_de_queijo.webp"
+    ]
+  },
+  {
+    "id": "pastel-de-choclo",
+    "label": "Pastel de choclo chileno",
+    "name": "Pastel de choclo.jpg",
+    "author": "Paloma Baytelman from Santiago, Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastel_de_choclo.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "assets": [
+      "foto_pastel_de_choclo.webp"
+    ]
+  },
+  {
+    "id": "ajiaco-bogotano",
+    "label": "Ajiaco bogotano",
+    "name": "Ajiaco.jpg",
+    "author": "Mauricio Giraldo from Bogotá, Colombia",
+    "source": "https://commons.wikimedia.org/wiki/File:Ajiaco.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "assets": [
+      "foto_ajiaco_bogotano.webp"
+    ]
+  },
+  {
+    "id": "gallo-pinto-cr",
+    "label": "Gallo pinto costarricense",
+    "name": "Costa Rican Gallo Pinto.jpg",
+    "author": "Legendre17",
+    "source": "https://commons.wikimedia.org/wiki/File:Costa_Rican_Gallo_Pinto.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "assets": [
+      "foto_gallo_pinto_cr.webp"
+    ]
+  },
+  {
+    "id": "ropa-vieja",
+    "label": "Ropa vieja cubana",
+    "name": "RealRopaVieja.jpg",
+    "author": "TGrey89",
+    "source": "https://commons.wikimedia.org/wiki/File:RealRopaVieja.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "assets": [
+      "foto_ropa_vieja.webp"
+    ]
+  },
+  {
+    "id": "mangu",
+    "label": "Mangú con cebolla y acompañantes",
+    "name": "Mangu dominicano --Contenido- -Lonjas de salami fritas -Lonjas de queso blanco -Mangu o puré de plátano verde -Mantequilla --Este es un plato típico en el desayuno dominicano --República Dominicana - 2013-10-08 14-28.jpg",
+    "author": "Dominicanoventura",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangu_dominicano_--Contenido-_-Lonjas_de_salami_fritas_-Lonjas_de_queso_blanco_-Mangu_o_pur%C3%A9_de_pl%C3%A1tano_verde_-Mantequilla_--Este_es_un_plato_t%C3%ADpico_en_el_desayuno_dominicano_--Rep%C3%BAblica_Dominicana_-_2013-10-08_14-28.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "foto_mangu.webp"
+    ]
+  },
+  {
+    "id": "encebollado",
+    "label": "Encebollado de albacora",
+    "name": "Encebollado Ecuatoriano.jpg",
+    "author": "Josuadaniel",
+    "source": "https://commons.wikimedia.org/wiki/File:Encebollado_Ecuatoriano.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_encebollado.webp"
+    ]
+  },
+  {
+    "id": "pupusas",
+    "label": "Pupusas de frijol y queso",
+    "name": "Pupusas El Salvador Centro America.JPG",
+    "author": "JMRAFFi",
+    "source": "https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_pupusas.webp"
+    ]
+  },
+  {
+    "id": "pepian",
+    "label": "Pepián guatemalteco de pollo",
+    "name": "MyPlate gov Cultural Food (20241025-USDA-FNS-UNK-0077).jpg",
+    "author": "USDAgov",
+    "source": "https://commons.wikimedia.org/wiki/File:MyPlate_gov_Cultural_Food_(20241025-USDA-FNS-UNK-0077).jpg",
+    "license": "Dominio público",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "assets": [
+      "foto_pepian.webp"
+    ]
+  },
+  {
+    "id": "soup-joumou",
+    "label": "Sopa joumou haitiana",
+    "name": "Soup joumou.jpg",
+    "author": "Lëa-Kim Châteauneuf",
+    "source": "https://commons.wikimedia.org/wiki/File:Soup_joumou.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_soup_joumou.webp"
+    ]
+  },
+  {
+    "id": "baleadas",
+    "label": "Baleadas hondureñas",
+    "name": "Baleada SPS.jpg",
+    "author": "Ronny Medina",
+    "source": "https://commons.wikimedia.org/wiki/File:Baleada_SPS.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "assets": [
+      "foto_baleadas.webp"
+    ]
+  },
+  {
+    "id": "chilaquiles",
+    "label": "Chilaquiles verdes",
+    "name": "01 Chilaquiles verdes con frijoles chinos.jpg",
+    "author": "ismael villafranco",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Chilaquiles_verdes_con_frijoles_chinos.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "assets": [
+      "foto_chilaquiles.webp"
+    ]
+  },
+  {
+    "id": "vigoron-ni",
+    "label": "Vigorón nicaragüense",
+    "name": "VIGORON.JPG",
+    "author": "Nicaraguan food",
+    "source": "https://commons.wikimedia.org/wiki/File:VIGORON.JPG",
+    "license": "Dominio público",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "assets": [
+      "foto_vigoron_ni.webp"
+    ]
+  },
+  {
+    "id": "arroz-con-coco-pa",
+    "label": "Arroz con coco, pescado y patacones",
+    "name": "Arroz con coco, pescado frito y patacones.jpg",
+    "author": "ProtoplasmaKid",
+    "source": "https://commons.wikimedia.org/wiki/File:Arroz_con_coco,_pescado_frito_y_patacones.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_arroz_con_coco_pa.webp"
+    ]
+  },
+  {
+    "id": "sopa-paraguaya",
+    "label": "Sopa paraguaya",
+    "name": "Sopa Paraguaya 2.jpg",
+    "author": "Aterovi",
+    "source": "https://commons.wikimedia.org/wiki/File:Sopa_Paraguaya_2.jpg",
+    "license": "Dominio público",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "assets": [
+      "foto_sopa_paraguaya.webp"
+    ]
+  },
+  {
+    "id": "lomo-saltado",
+    "label": "Lomo saltado peruano",
+    "name": "Lomo-saltado-perudelights.jpg",
+    "author": "WikiHes",
+    "source": "https://commons.wikimedia.org/wiki/File:Lomo-saltado-perudelights.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_lomo_saltado.webp"
+    ]
+  },
+  {
+    "id": "chivito",
+    "label": "Chivito uruguayo al pan",
+    "name": "Chivito al pan uruguayo.jpg",
+    "author": "mattrubens",
+    "source": "https://commons.wikimedia.org/wiki/File:Chivito_al_pan_uruguayo.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "assets": [
+      "foto_chivito.webp"
+    ]
+  },
+  {
+    "id": "cachapas",
+    "label": "Cachapas con queso de mano",
+    "name": "Cachapa.jpg",
+    "author": "daniablr",
+    "source": "https://commons.wikimedia.org/wiki/File:Cachapa.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "foto_cachapas.webp"
+    ]
+  },
+  {
+    "id": "fry-jacks",
+    "label": "Fry jacks beliceños",
+    "name": "Fry jacks with eggs and salsa.jpg",
+    "author": "US Embassy Belize",
+    "source": "https://commons.wikimedia.org/wiki/File:Fry_jacks_with_eggs_and_salsa.jpg",
+    "license": "Dominio público",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "assets": [
+      "foto_fry_jacks.webp"
+    ]
+  },
+  {
+    "id": "pepperpot-guyana",
+    "label": "Pepperpot guyanés",
+    "name": "Pepperpot (16135006279).jpg",
+    "author": "Simon Abrams from Brooklyn, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepperpot_(16135006279).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "assets": [
+      "foto_pepperpot_guyana.webp"
+    ]
+  },
+  {
+    "id": "pom-surinam",
+    "label": "Pom surinamés de pollo",
+    "name": "Pom gerecht.JPG",
+    "author": "Alfredo1980 (atribuido por Wikimedia Commons)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pom_gerecht.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "assets": [
+      "foto_pom_surinam.webp"
+    ]
+  },
+  {
+    "id": "arroz-con-gandules",
+    "label": "Arroz con gandules",
+    "name": "Arroz con gandules.jpg",
+    "author": "Jose Kevo from Springfield, Missouri, EEUU",
+    "source": "https://commons.wikimedia.org/wiki/File:Arroz_con_gandules.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "assets": [
+      "foto_arroz_con_gandules.webp"
+    ]
   }
 ]
