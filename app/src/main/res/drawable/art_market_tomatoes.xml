@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="184dp" android:height="170dp" android:viewportWidth="184" android:viewportHeight="170">
+    <!-- The loose contours and separate ink layers are drawn in the vector. -->
+    <path android:fillColor="#FFF1CA"
+        android:pathData="M31,89 C25,68 32,41 49,28 C69,10 113,15 136,24 C155,32 169,58 167,80 C165,103 178,123 163,138 C149,154 114,155 94,151 C74,150 69,164 47,155 C26,147 19,115 31,89 Z" />
+    <path android:strokeColor="#26334A" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M16,82 L4,79 M19,70 L11,63 M23,63 L22,53 M149,30 L156,20 M157,39 L169,35 M159,48 L170,49 M176,76 L178,76 M172,86 L174,87 M60,155 L57,160 M48,153 L45,157" />
+    <path android:strokeColor="#D99D38" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M31,139 Q49,155 80,142 M35,145 Q51,156 70,152 M40,150 L54,157 M128,156 L146,159 M139,152 L155,154 M157,149 L165,150" />
+    <!-- A whole tomato, stem and short, curved strokes along the skin. -->
+    <path android:fillColor="#DC5439" android:strokeColor="#713227" android:strokeWidth="1.6"
+        android:pathData="M105,47 C126,49 140,70 136,91 C133,115 111,138 84,139 C71,140 63,136 58,135 C37,135 22,121 19,103 C15,85 22,69 34,60 C44,51 55,50 69,52 C82,46 91,43 105,47 Z" />
+    <path android:fillColor="#EF7952"
+        android:pathData="M25,98 C28,110 37,119 50,123 C64,130 84,125 96,120 C107,115 118,109 126,99 C118,124 100,136 81,138 Q67,139 56,133 C40,133 28,126 23,111 Z" />
+    <path android:strokeColor="#FFE0A4" android:strokeWidth="2.7" android:strokeLineCap="round"
+        android:pathData="M40,70 C29,77 28,89 30,96 M30,102 L32,107 M48,66 L53,65 M60,67 L62,66" />
+    <path android:strokeColor="#AE3B2C" android:strokeWidth="1.5" android:strokeLineCap="round"
+        android:pathData="M45,117 Q52,120 58,120 M52,124 L59,126 M64,124 L71,124 M64,130 L73,131 M76,129 L83,128 M79,134 L88,132 M34,112 L38,116 M39,122 L45,125" />
+    <path android:fillColor="#39583C" android:strokeColor="#253744" android:strokeWidth="1.5" android:strokeLineJoin="round"
+        android:pathData="M77,52 C62,42 53,41 46,43 Q57,47 62,55 Q51,58 48,66 C61,67 71,59 75,59 C78,65 80,72 87,76 Q89,67 84,58 C96,61 106,62 114,56 Q93,55 89,51 C95,45 103,36 104,29 C94,29 86,35 78,48 C78,36 77,28 69,21 L65,25 Q74,40 73,50 Z" />
+    <path android:strokeColor="#A4AD61" android:strokeWidth="1.6" android:strokeLineCap="round"
+        android:pathData="M69,24 Q76,33 76,47 M82,50 Q92,38 99,34 M63,54 L57,58 M88,54 L100,57" />
+    <!-- Cut tomato, with alternating seed pockets and a printed outline. -->
+    <group android:pivotX="128" android:pivotY="116" android:rotation="-19">
+        <path android:fillColor="#9F3D32" android:strokeColor="#713227" android:strokeWidth="1.2"
+            android:pathData="M79,107 C89,92 112,86 135,90 C155,92 170,102 175,116 L174,124 C168,141 146,150 120,148 C93,146 80,138 77,123 Z" />
+        <path android:fillColor="#F37B56" android:strokeColor="#713227" android:strokeWidth="1.5"
+            android:pathData="M78,112 C86,97 107,90 128,91 C155,91 172,101 175,114 C178,128 158,139 135,141 C110,144 85,136 79,126 Q76,119 78,112 Z" />
+        <path android:fillColor="#FFE2A8"
+            android:pathData="M86,113 C94,101 113,96 132,97 C149,97 166,104 168,114 C170,125 154,133 134,135 C113,137 95,132 88,125 Q83,121 86,113 Z" />
+        <path android:fillColor="#C54B3B"
+            android:pathData="M91,116 C93,105 111,101 123,102 Q124,109 115,114 C107,120 100,121 91,116 Z M132,102 C145,100 162,108 164,114 Q154,121 143,116 Q134,113 132,102 Z M95,122 Q110,117 122,120 L119,131 Q103,131 95,122 Z M129,121 Q149,129 160,120 C155,129 141,132 130,132 Z" />
+        <path android:strokeColor="#FFE8B9" android:strokeWidth="2.1" android:strokeLineCap="round"
+            android:pathData="M101,109 L104,111 M111,106 L114,107 M144,107 L148,108 M152,111 L155,112 M106,124 L109,125 M114,124 L115,126 M137,127 L140,128 M145,126 L148,125" />
+        <path android:strokeColor="#FFD189" android:strokeWidth="1.2" android:strokeLineCap="round"
+            android:pathData="M86,134 L91,136 M94,139 L99,141 M105,142 L109,144 M115,144 L119,145 M145,144 L150,142 M154,140 L158,138 M162,137 L165,133" />
+    </group>
+</vector>

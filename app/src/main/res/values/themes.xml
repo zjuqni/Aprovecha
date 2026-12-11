@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Aprovecha" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8F6ED</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#284637</item>
+    </style>
+</resources>
