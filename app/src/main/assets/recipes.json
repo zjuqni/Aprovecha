@@ -1,0 +1,1258 @@
+{
+  "ingredients": [
+    {
+      "id": "huevo",
+      "name": "Huevo",
+      "aliases": [
+        "huevos"
+      ]
+    },
+    {
+      "id": "tomate",
+      "name": "Tomate",
+      "aliases": [
+        "tomates",
+        "tomate cherry",
+        "jitomate"
+      ]
+    },
+    {
+      "id": "queso",
+      "name": "Queso",
+      "aliases": [
+        "queso fresco",
+        "mozzarella",
+        "queso rallado"
+      ]
+    },
+    {
+      "id": "yogur",
+      "name": "Yogur natural",
+      "aliases": [
+        "yogur",
+        "yogurt",
+        "yoghurt"
+      ]
+    },
+    {
+      "id": "platano",
+      "name": "Plátano",
+      "aliases": [
+        "banana",
+        "banano",
+        "guineo"
+      ]
+    },
+    {
+      "id": "avena",
+      "name": "Avena",
+      "aliases": [
+        "copos de avena"
+      ]
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "aliases": [
+        "macarrones",
+        "penne",
+        "espaguetis"
+      ]
+    },
+    {
+      "id": "arroz",
+      "name": "Arroz",
+      "aliases": [
+        "arroz blanco"
+      ]
+    },
+    {
+      "id": "zanahoria",
+      "name": "Zanahoria",
+      "aliases": [
+        "zanahorias"
+      ]
+    },
+    {
+      "id": "arvejas",
+      "name": "Arvejas",
+      "aliases": [
+        "guisantes",
+        "chícharos"
+      ]
+    },
+    {
+      "id": "leche",
+      "name": "Leche",
+      "aliases": [
+        "leche entera",
+        "leche semidesnatada"
+      ]
+    },
+    {
+      "id": "cebolla",
+      "name": "Cebolla",
+      "aliases": [
+        "cebolla blanca"
+      ]
+    },
+    {
+      "id": "papa",
+      "name": "Papa",
+      "aliases": [
+        "patata",
+        "papas"
+      ]
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "aliases": [
+        "pan de molde",
+        "pan integral",
+        "tostadas"
+      ]
+    },
+    {
+      "id": "garbanzo",
+      "name": "Garbanzo cocido",
+      "aliases": [
+        "garbanzos cocidos"
+      ]
+    },
+    {
+      "id": "atun",
+      "name": "Atún",
+      "aliases": [
+        "atún en lata"
+      ]
+    },
+    {
+      "id": "espinaca",
+      "name": "Espinaca",
+      "aliases": [
+        "espinacas"
+      ]
+    },
+    {
+      "id": "manzana",
+      "name": "Manzana",
+      "aliases": [
+        "manzanas"
+      ]
+    },
+    {
+      "id": "pepino",
+      "name": "Pepino",
+      "aliases": [
+        "pepinos"
+      ]
+    },
+    {
+      "id": "lenteja",
+      "name": "Lenteja cocida",
+      "aliases": [
+        "lentejas cocidas"
+      ]
+    },
+    {
+      "id": "maiz",
+      "name": "Maíz",
+      "aliases": [
+        "choclo",
+        "maíz dulce"
+      ]
+    },
+    {
+      "id": "pimiento",
+      "name": "Pimiento",
+      "aliases": [
+        "pimentón"
+      ]
+    },
+    {
+      "id": "arepa",
+      "name": "Arepa",
+      "aliases": [
+        "arepas"
+      ]
+    },
+    {
+      "id": "pasta_cocida",
+      "name": "Pasta cocida",
+      "aliases": [
+        "espaguetis cocidos"
+      ]
+    },
+    {
+      "id": "arroz_cocido",
+      "name": "Arroz cocido",
+      "aliases": [
+        "arroz del día anterior"
+      ]
+    },
+    {
+      "id": "aguacate",
+      "name": "Aguacate",
+      "aliases": [
+        "palta"
+      ]
+    },
+    {
+      "id": "verde",
+      "name": "Plátano verde",
+      "aliases": [
+        "verde",
+        "plátano macho verde",
+        "plátano de cocinar"
+      ]
+    },
+    {
+      "id": "mote",
+      "name": "Mote cocido",
+      "aliases": [
+        "maíz mote",
+        "mote",
+        "maíz blanco cocido"
+      ]
+    },
+    {
+      "id": "remolacha",
+      "name": "Remolacha cocida",
+      "aliases": [
+        "betabel cocido",
+        "betarraga cocida"
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "tortilla",
+      "name": "Tortilla de tomate y queso",
+      "minutes": 14,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "huevo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "120",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "40",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta el tomate en trozos pequeños y dóralo unos minutos en la sartén.",
+        "Bate los huevos. Vierte sobre el tomate y reparte el queso.",
+        "Cocina a fuego medio hasta cuajar por completo. Dobla y sirve."
+      ],
+      "category": "MAIN",
+      "summary": "Una tortilla jugosa con tomate y queso fundido.",
+      "tip": "Deja que el tomate pierda el exceso de agua antes de añadir los huevos."
+    },
+    {
+      "id": "yogur",
+      "name": "Vaso de yogur con plátano y avena",
+      "minutes": 6,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "yogur",
+          "quantity": "125",
+          "unit": "G"
+        },
+        {
+          "ingredient": "platano",
+          "quantity": "90",
+          "unit": "G"
+        },
+        {
+          "ingredient": "avena",
+          "quantity": "25",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Pela el plátano y córtalo en rodajas finas.",
+        "Pon la mitad del yogur en un vaso y añade plátano y avena.",
+        "Repite las capas. Deja reposar dos minutos antes de comer."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Un desayuno en capas que se arma en pocos minutos.",
+      "tip": "Añade la avena al servir si prefieres que conserve el crujido."
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta con tomate",
+      "minutes": 22,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "pasta",
+          "quantity": "160",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "240",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "55",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece la pasta siguiendo el tiempo del envase y reserva un poco del agua de cocción.",
+        "Pica la cebolla y el tomate. Sofríe la cebolla y añade el tomate. Cocina diez minutos.",
+        "Incorpora la pasta y una cucharada de su agua a la salsa. Remueve y sirve."
+      ],
+      "category": "MAIN",
+      "summary": "Pasta con una salsa sencilla de tomate y cebolla.",
+      "tip": "Un poco del agua de cocción ayuda a que la salsa se adhiera a la pasta."
+    },
+    {
+      "id": "arroz",
+      "name": "Arroz salteado con verduras",
+      "minutes": 16,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "arroz_cocido",
+          "quantity": "240",
+          "unit": "G"
+        },
+        {
+          "ingredient": "zanahoria",
+          "quantity": "60",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arvejas",
+          "quantity": "70",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "1",
+          "unit": "UNIT"
+        }
+      ],
+      "steps": [
+        "Corta la zanahoria en dados pequeños. Saltéala con las arvejas hasta que estén tiernas.",
+        "Aparta las verduras a un lado de la sartén y revuelve el huevo en el otro hasta cuajarlo.",
+        "Añade el arroz y saltea todo junto hasta que esté bien caliente."
+      ],
+      "category": "MAIN",
+      "summary": "Arroz de sartén con verduras y huevo.",
+      "tip": "Ten los ingredientes cortados antes de empezar a saltear."
+    },
+    {
+      "id": "pan-tomate",
+      "name": "Tostadas gratinadas con tomate",
+      "minutes": 11,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "pan",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "45",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Tuesta ligeramente el pan para que resista el jugo del tomate.",
+        "Coloca rodajas finas de tomate y cubre con queso.",
+        "Gratina hasta que el queso se derrita y los bordes estén dorados."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Tostadas de tomate con queso recién gratinado.",
+      "tip": "Tuesta el pan antes de añadir tomate para que la base quede firme."
+    },
+    {
+      "id": "manzana-avena",
+      "name": "Avena tibia con manzana",
+      "minutes": 12,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "avena",
+          "quantity": "40",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "180",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "manzana",
+          "quantity": "100",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta la manzana en cubos pequeños.",
+        "Cuece la avena y la leche a fuego bajo, removiendo hasta que espesen.",
+        "Añade la manzana al final y cocina dos minutos más."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Un cuenco tibio de avena y manzana.",
+      "tip": "Corta la manzana en dados pequeños para que se ablande rápido."
+    },
+    {
+      "id": "ensalada-garbanzo",
+      "name": "Ensalada de garbanzos y pepino",
+      "minutes": 10,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "garbanzo",
+          "quantity": "220",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pepino",
+          "quantity": "130",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "100",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Enjuaga y escurre los garbanzos ya cocidos.",
+        "Corta el pepino y el tomate en cubos pequeños.",
+        "Mezcla en un cuenco y deja reposar unos minutos antes de servir."
+      ],
+      "category": "SIDES",
+      "summary": "Garbanzos, pepino y tomate en una ensalada fresca.",
+      "tip": "Escurre bien los garbanzos y agrega el tomate al final."
+    },
+    {
+      "id": "papa-queso",
+      "name": "Papas doradas con queso",
+      "minutes": 25,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "papa",
+          "quantity": "350",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "75",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "65",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Hierve las papas cortadas hasta que estén tiernas y escúrrelas.",
+        "Dora la cebolla en una sartén y añade las papas para formar una costra.",
+        "Cubre con queso y tapa a fuego bajo hasta que se derrita."
+      ],
+      "category": "SIDES",
+      "summary": "Papas con bordes dorados y queso fundido.",
+      "tip": "Escurre las papas antes de llevarlas a la sartén para que doren mejor."
+    },
+    {
+      "id": "atun-maiz",
+      "name": "Ensalada de atún y maíz",
+      "minutes": 8,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "atun",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "maiz",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pepino",
+          "quantity": "100",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Escurre el atún y el maíz.",
+        "Corta el pepino en dados y desmenuza el atún con un tenedor.",
+        "Mezcla los tres ingredientes y sirve fresco."
+      ],
+      "category": "MAIN",
+      "summary": "Una ensalada rápida de atún, maíz y pepino.",
+      "tip": "Escurre primero el atún y el maíz para conservar la textura del pepino."
+    },
+    {
+      "id": "lenteja-tomate",
+      "name": "Lentejas rápidas con tomate",
+      "minutes": 18,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "lenteja",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "200",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "80",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Pica la cebolla y cocínala hasta que esté transparente.",
+        "Agrega el tomate troceado y deja que pierda parte de su jugo.",
+        "Incorpora las lentejas cocidas con un poco de agua. Hierve suavemente cinco minutos."
+      ],
+      "category": "MAIN",
+      "summary": "Lentejas espesas con un sofrito sencillo de tomate.",
+      "tip": "Aplasta una cucharada de lentejas para espesar el guiso."
+    },
+    {
+      "id": "espinaca-huevo",
+      "name": "Huevos revueltos con espinaca",
+      "minutes": 9,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "huevo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "espinaca",
+          "quantity": "75",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "30",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Lava la espinaca y saltéala brevemente.",
+        "Añade los huevos batidos y remueve a fuego bajo hasta que cuajen.",
+        "Desmenuza el queso encima y retira del fuego."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Huevos revueltos con espinaca y queso.",
+      "tip": "Escurre el agua que suelte la espinaca antes de añadir el huevo."
+    },
+    {
+      "id": "batido-platano",
+      "name": "Batido de plátano y avena",
+      "minutes": 5,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "platano",
+          "quantity": "110",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "220",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "avena",
+          "quantity": "20",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Pela el plátano y córtalo en trozos.",
+        "Licúa con la leche y la avena hasta obtener una textura lisa.",
+        "Sirve en un vaso y remueve si la avena se asienta."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Plátano, leche y avena en un batido cremoso.",
+      "tip": "Si lo quieres más espeso, usa leche fría y deja reposar la avena un par de minutos."
+    },
+    {
+      "id": "arepa-aguacate",
+      "name": "Arepa de aguacate y queso",
+      "minutes": 10,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "arepa",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "aguacate",
+          "quantity": "70",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "40",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Dora la arepa por ambos lados en una sartén.",
+        "Aplasta el aguacate y desmenuza el queso.",
+        "Abre la arepa tibia, rellénala y sirve."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Una arepa dorada con aguacate y queso.",
+      "tip": "Abre la arepa cuando esté tibia y rellénala justo antes de comer."
+    },
+    {
+      "id": "arepa-huevo",
+      "name": "Arepa de huevo y tomate",
+      "minutes": 13,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "arepa",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "1",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "80",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Calienta la arepa en la sartén y ábrela por un borde.",
+        "Cocina el tomate picado hasta que se ablande. Añade el huevo batido y remueve hasta cuajar.",
+        "Rellena la arepa con el revuelto."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Una arepa rellena de huevo y tomate.",
+      "tip": "Cocina el tomate hasta reducir su jugo para que el relleno se mantenga dentro."
+    },
+    {
+      "id": "pimiento-arroz",
+      "name": "Pimiento relleno de arroz",
+      "minutes": 28,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "pimiento",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arroz_cocido",
+          "quantity": "200",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "70",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Parte los pimientos a lo largo y quita las semillas.",
+        "Rellena las mitades con arroz cocido y queso. Hornea a 200 °C hasta que el pimiento esté tierno.",
+        "Deja reposar cinco minutos antes de servir."
+      ],
+      "category": "MAIN",
+      "summary": "Pimientos horneados con arroz y queso.",
+      "tip": "Escoge pimientos que puedan apoyarse boca arriba al cortarlos."
+    },
+    {
+      "id": "arroz-zanahoria",
+      "name": "Arroz con zanahoria y arvejas",
+      "minutes": 27,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "arroz",
+          "quantity": "160",
+          "unit": "G"
+        },
+        {
+          "ingredient": "zanahoria",
+          "quantity": "85",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arvejas",
+          "quantity": "70",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Ralla la zanahoria gruesa y rehógala brevemente.",
+        "Incorpora el arroz y el agua indicada en el envase. Tapa y cocina a fuego bajo.",
+        "Añade las arvejas al final y cocina hasta que estén tiernas."
+      ],
+      "category": "SIDES",
+      "summary": "Arroz con zanahoria y arvejas para acompañar.",
+      "tip": "Ralla la zanahoria gruesa para que aún se note después de cocer el arroz."
+    },
+    {
+      "id": "pasta-espinaca",
+      "name": "Pasta de sartén con espinaca",
+      "minutes": 12,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "pasta_cocida",
+          "quantity": "240",
+          "unit": "G"
+        },
+        {
+          "ingredient": "espinaca",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "55",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Saltea la espinaca lavada hasta que baje de volumen.",
+        "Añade la pasta cocida con una cucharada de agua y calienta bien.",
+        "Agrega el queso, mezcla y sirve caliente."
+      ],
+      "category": "MAIN",
+      "summary": "Una pasta de sartén con espinaca y queso.",
+      "tip": "Incorpora el queso al final para que se funda con el calor de la pasta."
+    },
+    {
+      "id": "papa-atun",
+      "name": "Papas tibias con atún",
+      "minutes": 24,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "papa",
+          "quantity": "300",
+          "unit": "G"
+        },
+        {
+          "ingredient": "atun",
+          "quantity": "120",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "35",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta las papas en cubos y hiérvelas hasta que estén tiernas.",
+        "Pica la cebolla muy fina y desmenuza el atún escurrido.",
+        "Mezcla con las papas tibias sin aplastarlas."
+      ],
+      "category": "MAIN",
+      "summary": "Papas tibias y atún con cebolla fresca.",
+      "tip": "Si prefieres una cebolla más suave, enjuágala con agua fría después de cortarla."
+    },
+    {
+      "id": "garbanzo-pimiento",
+      "name": "Garbanzos salteados con pimiento",
+      "minutes": 16,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "garbanzo",
+          "quantity": "250",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pimiento",
+          "quantity": "130",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "60",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta el pimiento y la cebolla en tiras.",
+        "Dóralos en una sartén hasta que los bordes tomen color.",
+        "Añade los garbanzos cocidos y saltea cuatro minutos más."
+      ],
+      "category": "MAIN",
+      "summary": "Garbanzos calientes con pimiento dulce y cebolla.",
+      "tip": "Seca los garbanzos antes de saltearlos para que se doren con mayor facilidad."
+    },
+    {
+      "id": "yogur-manzana",
+      "name": "Yogur con manzana salteada",
+      "minutes": 10,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "yogur",
+          "quantity": "160",
+          "unit": "G"
+        },
+        {
+          "ingredient": "manzana",
+          "quantity": "120",
+          "unit": "G"
+        },
+        {
+          "ingredient": "avena",
+          "quantity": "20",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta la manzana en dados y saltéala con una cucharada de agua hasta que se ablande.",
+        "Tuesta la avena unos minutos en una sartén seca.",
+        "Sirve el yogur con la manzana tibia y termina con la avena."
+      ],
+      "category": "DESSERT",
+      "summary": "Yogur frío con manzana tibia y avena tostada.",
+      "tip": "Tuesta la avena con la sartén seca y muévela con frecuencia."
+    },
+    {
+      "id": "tortitas-avena",
+      "name": "Tortitas de plátano y avena",
+      "minutes": 15,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "platano",
+          "quantity": "105",
+          "unit": "G"
+        },
+        {
+          "ingredient": "avena",
+          "quantity": "45",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "1",
+          "unit": "UNIT"
+        }
+      ],
+      "steps": [
+        "Aplasta el plátano con un tenedor. Mézclalo con el huevo y la avena.",
+        "Deja reposar la masa tres minutos para que la avena se humedezca.",
+        "Cocina porciones pequeñas a fuego medio hasta que se doren y se cocinen por ambos lados."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Tortitas tiernas hechas con plátano, avena y huevo.",
+      "tip": "Hazlas pequeñas para poder darles la vuelta sin romperlas."
+    },
+    {
+      "id": "tostada-aguacate",
+      "name": "Tostada de aguacate y huevo",
+      "minutes": 10,
+      "servings": 1,
+      "requirements": [
+        {
+          "ingredient": "pan",
+          "quantity": "65",
+          "unit": "G"
+        },
+        {
+          "ingredient": "aguacate",
+          "quantity": "80",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "1",
+          "unit": "UNIT"
+        }
+      ],
+      "steps": [
+        "Tuesta el pan hasta que quede firme.",
+        "Corta el aguacate en láminas y acomódalas sobre el pan.",
+        "Cocina el huevo a tu gusto y sírvelo encima de la tostada."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Pan tostado, aguacate y huevo en una sola tostada.",
+      "tip": "Unta parte del aguacate para fijar las láminas al pan."
+    },
+    {
+      "id": "menestra-arroz",
+      "name": "Menestra de lentejas con arroz",
+      "minutes": 25,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "lenteja",
+          "quantity": "260",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arroz",
+          "quantity": "140",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pimiento",
+          "quantity": "70",
+          "unit": "G"
+        },
+        {
+          "ingredient": "zanahoria",
+          "quantity": "60",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "70",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cuece el arroz siguiendo las instrucciones del paquete.",
+        "Corta la cebolla, la zanahoria y el pimiento en dados. Cocínalos en una olla hasta que se ablanden.",
+        "Añade las lentejas cocidas y un poco de agua. Cocina a fuego suave hasta que espese y sirve con el arroz."
+      ],
+      "category": "MAIN",
+      "summary": "Menestra casera de lentejas con arroz blanco.",
+      "tip": "Si la menestra espesa demasiado, añade agua de a cucharadas.",
+      "country": "EC"
+    },
+    {
+      "id": "papas-espinaca",
+      "name": "Papas a la sartén con espinaca",
+      "minutes": 22,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "papa",
+          "quantity": "320",
+          "unit": "G"
+        },
+        {
+          "ingredient": "espinaca",
+          "quantity": "95",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "60",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta las papas en rodajas y hiérvelas hasta que estén casi tiernas. Escúrrelas.",
+        "Dora las rodajas en una sartén. Añade la espinaca y remueve hasta que pierda volumen.",
+        "Desmenuza el queso sobre las papas, tapa un minuto y sirve."
+      ],
+      "category": "SIDES",
+      "summary": "Rodajas doradas con espinaca y queso fresco.",
+      "tip": "Deja espacio entre las papas al dorarlas para que se forme una costra."
+    },
+    {
+      "id": "choclo-arvejas",
+      "name": "Choclo, arvejas y queso fresco",
+      "minutes": 13,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "maiz",
+          "quantity": "180",
+          "unit": "G"
+        },
+        {
+          "ingredient": "arvejas",
+          "quantity": "100",
+          "unit": "G"
+        },
+        {
+          "ingredient": "tomate",
+          "quantity": "90",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "70",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Cocina el choclo y las arvejas hasta que estén tiernos. Escúrrelos.",
+        "Corta el tomate en cubos y desmenuza el queso.",
+        "Mezcla todo en un bol y sirve tibio."
+      ],
+      "category": "SIDES",
+      "summary": "Un bol tibio de choclo, arvejas y queso fresco.",
+      "tip": "Desmenuza el queso con los dedos justo antes de mezclar.",
+      "country": "EC"
+    },
+    {
+      "id": "arroz-maiz",
+      "name": "Arroz salteado con choclo y pimiento",
+      "minutes": 12,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "arroz_cocido",
+          "quantity": "260",
+          "unit": "G"
+        },
+        {
+          "ingredient": "maiz",
+          "quantity": "120",
+          "unit": "G"
+        },
+        {
+          "ingredient": "pimiento",
+          "quantity": "90",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "50",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Corta la cebolla y el pimiento en dados pequeños y saltéalos.",
+        "Añade el choclo, el arroz cocido y un chorrito de agua.",
+        "Remueve a fuego medio-alto hasta que el arroz esté bien caliente y el agua se haya evaporado."
+      ],
+      "category": "MAIN",
+      "summary": "Arroz salteado con choclo y pimiento rojo.",
+      "tip": "Suelta los granos con un tenedor antes de volcarlos en la sartén."
+    },
+    {
+      "id": "locro-papa",
+      "name": "Locro de papa",
+      "minutes": 34,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "papa",
+          "quantity": "450",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "55",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "160",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "70",
+          "unit": "G"
+        },
+        {
+          "ingredient": "aguacate",
+          "quantity": "70",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Sofríe la cebolla picada en la olla con un poco de aceite. Agrega las papas en dados y cubre con agua.",
+        "Cocina hasta que las papas estén tiernas. Aplasta algunas contra el borde de la olla para espesar el caldo.",
+        "Añade la leche y el queso desmenuzado. Calienta a fuego bajo y sirve con aguacate."
+      ],
+      "category": "MAIN",
+      "summary": "Una sopa cremosa de papa con queso y aguacate.",
+      "tip": "Aplasta parte de la papa cocida para dar cuerpo al locro.",
+      "country": "EC"
+    },
+    {
+      "id": "mote-pillo",
+      "name": "Mote pillo",
+      "minutes": 16,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "mote",
+          "quantity": "260",
+          "unit": "G"
+        },
+        {
+          "ingredient": "huevo",
+          "quantity": "2",
+          "unit": "UNIT"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "60",
+          "unit": "ML"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "45",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Escurre el mote cocido y sofríe la cebolla hasta que esté transparente.",
+        "Incorpora el mote y la leche. Cocina unos minutos hasta que se absorba el líquido.",
+        "Añade los huevos batidos y remueve a fuego medio hasta que cuajen. Sirve caliente."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Mote salteado con huevo y un toque de leche.",
+      "tip": "Añade el huevo cuando se haya absorbido la mayor parte de la leche.",
+      "country": "EC"
+    },
+    {
+      "id": "bolon-verde",
+      "name": "Bolones de verde con queso",
+      "minutes": 28,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "verde",
+          "quantity": "380",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "100",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Pela el verde, córtalo en trozos y hiérvelo hasta que esté tierno. Reserva un poco del agua.",
+        "Aplasta el verde caliente. Añade un chorrito del agua si lo necesitas para unir la masa.",
+        "Forma bolas rellenas de queso y dóralas por todos los lados en una sartén con un poco de aceite."
+      ],
+      "category": "BREAKFAST",
+      "summary": "Plátano verde majado con centro de queso.",
+      "tip": "Forma las bolas mientras la masa todavía esté tibia.",
+      "country": "EC"
+    },
+    {
+      "id": "ensalada-remolacha",
+      "name": "Ensalada de remolacha y papa",
+      "minutes": 23,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "remolacha",
+          "quantity": "200",
+          "unit": "G"
+        },
+        {
+          "ingredient": "papa",
+          "quantity": "260",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "35",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Hierve las papas cortadas en dados hasta que estén tiernas. Escúrrelas y deja que se enfríen.",
+        "Corta la remolacha cocida en dados y pica la cebolla muy fina.",
+        "Mezcla las verduras y adereza al gusto con aceite y unas gotas de vinagre o limón."
+      ],
+      "category": "SIDES",
+      "summary": "Remolacha y papa en una ensalada de colores intensos.",
+      "tip": "Mezcla al final si quieres conservar el color claro de las papas."
+    },
+    {
+      "id": "arroz-leche",
+      "name": "Arroz con leche",
+      "minutes": 38,
+      "servings": 3,
+      "requirements": [
+        {
+          "ingredient": "arroz",
+          "quantity": "105",
+          "unit": "G"
+        },
+        {
+          "ingredient": "leche",
+          "quantity": "550",
+          "unit": "ML"
+        }
+      ],
+      "steps": [
+        "Cocina el arroz en agua hasta que comience a ablandarse. Escurre el agua que sobre.",
+        "Vierte la leche y cocina a fuego bajo, removiendo con frecuencia hasta que tome una textura cremosa.",
+        "Endulza y perfuma con canela si tienes. Deja reposar unos minutos y sirve tibio o refrigerado."
+      ],
+      "category": "DESSERT",
+      "summary": "Un postre cremoso que puedes servir tibio o frío.",
+      "tip": "Usa fuego bajo y remueve el fondo de la olla para que la leche no se pegue."
+    },
+    {
+      "id": "llapingachos",
+      "name": "Llapingachos de queso",
+      "minutes": 31,
+      "servings": 2,
+      "requirements": [
+        {
+          "ingredient": "papa",
+          "quantity": "500",
+          "unit": "G"
+        },
+        {
+          "ingredient": "queso",
+          "quantity": "105",
+          "unit": "G"
+        },
+        {
+          "ingredient": "cebolla",
+          "quantity": "40",
+          "unit": "G"
+        }
+      ],
+      "steps": [
+        "Hierve las papas y aplástalas todavía calientes. Mezcla con la cebolla previamente sofrita.",
+        "Forma tortillas gruesas, rellena cada una con queso y sella los bordes.",
+        "Dóralas en una sartén a fuego medio. Dales la vuelta cuando la base se despegue con facilidad."
+      ],
+      "category": "SIDES",
+      "summary": "Tortillas de papa doradas por fuera y rellenas de queso.",
+      "tip": "Espera a que se forme la costra antes de darles la vuelta.",
+      "country": "EC"
+    }
+  ]
+}

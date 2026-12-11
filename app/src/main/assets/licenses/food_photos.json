@@ -1,0 +1,248 @@
+[
+  {
+    "id": "tortilla",
+    "label": "Tortilla de tomate y queso",
+    "name": "close-up-of-omelette-garnished-with-tomatoes-and-chives",
+    "author": "Vero Lova",
+    "source": "https://www.pexels.com/photo/close-up-of-omelette-garnished-with-tomatoes-and-chives-33010016/",
+    "license": "Licencia Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "assets": [
+      "foto_tortilla.webp",
+      "mini_tortilla.webp"
+    ]
+  },
+  {
+    "id": "yogur",
+    "label": "Vaso de yogur con plátano y avena",
+    "name": "healthy-granola-yogurt-bowl-with-banana-slices",
+    "author": "Keith David Pearson",
+    "source": "https://www.pexels.com/photo/healthy-granola-yogurt-bowl-with-banana-slices-35663668/",
+    "license": "Licencia Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "assets": [
+      "foto_yogur.webp",
+      "mini_yogur.webp"
+    ]
+  },
+  {
+    "id": "pasta",
+    "label": "Pasta con tomate",
+    "name": "Penne with tomato 20100915.jpg",
+    "author": "Georges Seguin ( Okki )",
+    "source": "https://commons.wikimedia.org/wiki/File:Penne_with_tomato_20100915.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "foto_pasta.webp",
+      "mini_pasta.webp"
+    ]
+  },
+  {
+    "id": "arroz",
+    "label": "Arroz salteado con verduras",
+    "name": "Rice, carrots, peas, and chive, stir-fried - Massachusetts.jpg",
+    "author": "Daderot",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice,_carrots,_peas,_and_chive,_stir-fried_-_Massachusetts.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_arroz.webp",
+      "mini_arroz.webp"
+    ]
+  },
+  {
+    "id": "pan-tomate",
+    "label": "Tostadas gratinadas con tomate",
+    "name": "Toast with cheddar cheese and tomato.jpg",
+    "author": "OKJaguar",
+    "source": "https://commons.wikimedia.org/wiki/File:Toast_with_cheddar_cheese_and_tomato.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "assets": [
+      "foto_pan_tomate.webp",
+      "mini_pan_tomate.webp"
+    ]
+  },
+  {
+    "id": "manzana-avena",
+    "label": "Avena tibia con manzana",
+    "name": "Apple oatmeal 2.jpg",
+    "author": "Shisma",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_oatmeal_2.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "assets": [
+      "foto_manzana_avena.webp",
+      "mini_manzana_avena.webp"
+    ]
+  },
+  {
+    "id": "atun-maiz",
+    "label": "Ensalada de atún y maíz",
+    "name": "Tuna salad on mixed greens, with corn, carrots, tomatoes, olive oil, red vinegar, and black pepper - Massachusetts.jpg",
+    "author": "Daderot",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuna_salad_on_mixed_greens,_with_corn,_carrots,_tomatoes,_olive_oil,_red_vinegar,_and_black_pepper_-_Massachusetts.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "assets": [
+      "foto_atun_maiz.webp",
+      "mini_atun_maiz.webp"
+    ]
+  },
+  {
+    "id": "lenteja-tomate",
+    "label": "Lentejas rápidas con tomate",
+    "name": "Ragoût aux lentilles.jpg",
+    "author": "Zantastik",
+    "source": "https://commons.wikimedia.org/wiki/File:Rago%C3%BBt_aux_lentilles.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "foto_lenteja_tomate.webp",
+      "mini_lenteja_tomate.webp"
+    ]
+  },
+  {
+    "id": "batido-platano",
+    "label": "Batido de plátano y avena",
+    "name": "Banana milkshake.jpg",
+    "author": "Regina Gbolo",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_milkshake.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "assets": [
+      "foto_batido_platano.webp",
+      "mini_batido_platano.webp"
+    ]
+  },
+  {
+    "id": "arepa-huevo",
+    "label": "Arepa de huevo y tomate",
+    "name": "Arepa de huevo.jpg",
+    "author": "Jdvillalobos",
+    "source": "https://commons.wikimedia.org/wiki/File:Arepa_de_huevo.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "assets": [
+      "foto_arepa_huevo.webp",
+      "mini_arepa_huevo.webp"
+    ]
+  },
+  {
+    "id": "tortitas-avena",
+    "label": "Tortitas de plátano y avena",
+    "name": "plate-of-mini-pancakes-with-jam-and-banana-slices",
+    "author": "Diego Silveira",
+    "source": "https://www.pexels.com/photo/plate-of-mini-pancakes-with-jam-and-banana-slices-17896268/",
+    "license": "Licencia Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "assets": [
+      "foto_tortitas_avena.webp",
+      "mini_tortitas_avena.webp"
+    ]
+  },
+  {
+    "id": "tostada-aguacate",
+    "label": "Tostada de aguacate y huevo",
+    "name": "Avocado toast.jpg",
+    "author": "Pequeño mar",
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado_toast.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_tostada_aguacate.webp",
+      "mini_tostada_aguacate.webp"
+    ]
+  },
+  {
+    "id": "locro-papa",
+    "label": "Locro de papa",
+    "name": "Locro de papa.jpg",
+    "author": "J. Miers - User: (WT-shared) Jtesla16 at  wts wikivoyage",
+    "source": "https://commons.wikimedia.org/wiki/File:Locro_de_papa.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "foto_locro_papa.webp",
+      "mini_locro_papa.webp"
+    ]
+  },
+  {
+    "id": "mote-pillo",
+    "label": "Mote pillo",
+    "name": "Mote-pillo.jpg",
+    "author": "Roduar",
+    "source": "https://commons.wikimedia.org/wiki/File:Mote-pillo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_mote_pillo.webp",
+      "mini_mote_pillo.webp"
+    ]
+  },
+  {
+    "id": "bolon-verde",
+    "label": "Bolones de verde con queso",
+    "name": "Bolones de verde.jpg",
+    "author": "David Ceballos",
+    "source": "https://commons.wikimedia.org/wiki/File:Bolones_de_verde.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "assets": [
+      "foto_bolon_verde.webp",
+      "mini_bolon_verde.webp"
+    ]
+  },
+  {
+    "id": "ensalada-remolacha",
+    "label": "Ensalada de remolacha y papa",
+    "name": "Beet salad.jpg",
+    "author": "E4024",
+    "source": "https://commons.wikimedia.org/wiki/File:Beet_salad.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_ensalada_remolacha.webp",
+      "mini_ensalada_remolacha.webp"
+    ]
+  },
+  {
+    "id": "arroz-leche",
+    "label": "Arroz con leche",
+    "name": "Arroz con leche (gastronomía Ecuatoriana).jpg",
+    "author": "Kevinmero",
+    "source": "https://commons.wikimedia.org/wiki/File:Arroz_con_leche_(gastronom%C3%ADa_Ecuatoriana).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "foto_arroz_leche.webp",
+      "mini_arroz_leche.webp"
+    ]
+  },
+  {
+    "id": "llapingachos",
+    "label": "Llapingachos de queso",
+    "name": "Llapingachos.jpg",
+    "author": "DFRod",
+    "source": "https://commons.wikimedia.org/wiki/File:Llapingachos.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "assets": [
+      "foto_llapingachos.webp",
+      "mini_llapingachos.webp"
+    ]
+  },
+  {
+    "id": "portada",
+    "label": "Bienvenida",
+    "name": "fresh-vegetables-over-a-table",
+    "author": "Marcelo Verfe",
+    "source": "https://www.pexels.com/photo/fresh-vegetables-over-a-table-6059778/",
+    "license": "Licencia Pexels",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "assets": [
+      "foto_portada.webp"
+    ]
+  }
+]
