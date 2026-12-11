@@ -1,0 +1,30 @@
+name: Publicación escalonada v2.6.0
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 4-11 11 12 *'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: aprovecha-publicacion-v260
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.repository == 'zjuqni/Aprovecha' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Comprobar repositorio y archivos de la release
+        run: |
+          gh auth setup-git --hostname github.com
+          git clone --no-tags "https://github.com/$GITHUB_REPOSITORY.git" "$RUNNER_TEMP/aprovecha"
+          bash "$RUNNER_TEMP/aprovecha/.github/publicar-v260.sh" --check
+      - name: Publicar los commits y la release
+        run: bash "$RUNNER_TEMP/aprovecha/.github/publicar-v260.sh"
