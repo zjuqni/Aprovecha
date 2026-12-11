@@ -1,0 +1,410 @@
+[
+  {
+    "id": "producto:aguacate",
+    "label": "Aguacate",
+    "name": "Avocado.jpg",
+    "author": "No machine-readable author provided. Marco.Finke~commonswiki assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Avocado.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Avocado.jpg",
+    "assets": [
+      "products/aguacate.webp"
+    ]
+  },
+  {
+    "id": "producto:platano",
+    "label": "Banano",
+    "name": "Banana-Single.jpg",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana-Single.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "products/platano.webp"
+    ]
+  },
+  {
+    "id": "producto:zanahoria",
+    "label": "Zanahoria",
+    "name": "Carrots.jpg",
+    "author": "Medved'",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrots.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Carrots.jpg",
+    "assets": [
+      "products/zanahoria.webp"
+    ]
+  },
+  {
+    "id": "producto:huevo",
+    "label": "Huevo",
+    "name": "Chicken egg 2009-06-04.jpg",
+    "author": "Sun Ladder",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_egg_2009-06-04.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "products/huevo.webp"
+    ]
+  },
+  {
+    "id": "producto:ajo",
+    "label": "Ajo",
+    "name": "Garlic bulbs and cloves.jpg",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/ajo.webp"
+    ]
+  },
+  {
+    "id": "producto:leche",
+    "label": "Leche",
+    "name": "Glass of milk.jpg",
+    "author": "Santeri Viinamäki",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_of_milk.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/leche.webp"
+    ]
+  },
+  {
+    "id": "producto:tomate",
+    "label": "Tomate",
+    "name": "Tomato je.jpg",
+    "author": "Softeis",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "assets": [
+      "products/tomate.webp"
+    ]
+  },
+  {
+    "id": "producto:manzana",
+    "label": "Manzana",
+    "name": "Honeycrisp-Apple.jpg",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Honeycrisp-Apple.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "assets": [
+      "products/manzana.webp"
+    ]
+  },
+  {
+    "id": "producto:pimiento",
+    "label": "Pimiento",
+    "name": "Bell pepper.jpg",
+    "author": "Justus Blümer from Deutschland",
+    "source": "https://commons.wikimedia.org/wiki/File:Bell_pepper.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "assets": [
+      "products/pimiento.webp"
+    ]
+  },
+  {
+    "id": "producto:pan",
+    "label": "Pan",
+    "name": "Bread.jpg",
+    "author": "Срђан Весић",
+    "source": "https://commons.wikimedia.org/wiki/File:Serbian_bread.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "assets": [
+      "products/pan.webp"
+    ]
+  },
+  {
+    "id": "producto:pasta",
+    "label": "Pasta seca",
+    "name": "Fusilli.jpg",
+    "author": "rjp from London, UK",
+    "source": "https://commons.wikimedia.org/wiki/File:Fusilli.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "assets": [
+      "products/pasta.webp"
+    ]
+  },
+  {
+    "id": "producto:cebolla",
+    "label": "Cebolla",
+    "name": "Onion.jpg",
+    "author": "Donovan Govan.",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "assets": [
+      "products/cebolla.webp"
+    ]
+  },
+  {
+    "id": "producto:papa",
+    "label": "Papa",
+    "name": "Potatoes.jpg",
+    "author": "From http://www.usda.gov/oc/photo/94cs3834.htm , public domain. Originally uploaded on English Wikipedia by Ed g2s .",
+    "source": "https://commons.wikimedia.org/wiki/File:Potatoes.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Potatoes.jpg",
+    "assets": [
+      "products/papa.webp"
+    ]
+  },
+  {
+    "id": "producto:arroz",
+    "label": "Arroz",
+    "name": "Rice grains.jpg",
+    "author": "Vadakkan",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_grains.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "assets": [
+      "products/arroz.webp"
+    ]
+  },
+  {
+    "id": "producto:brocoli",
+    "label": "Brócoli",
+    "name": "Broccoli.jpg",
+    "author": "USDA Lance Cheung",
+    "source": "https://commons.wikimedia.org/wiki/File:Broccoli.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "assets": [
+      "products/brocoli.webp"
+    ]
+  },
+  {
+    "id": "producto:cafe",
+    "label": "Café",
+    "name": "Roasted coffee beans.jpg",
+    "author": "MarkSweep",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+    "assets": [
+      "products/cafe.webp"
+    ]
+  },
+  {
+    "id": "producto:limon",
+    "label": "Limón",
+    "name": "Lime-Whole-Split.jpg",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Lime-Whole-Split.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "assets": [
+      "products/limon.webp"
+    ]
+  },
+  {
+    "id": "producto:mango",
+    "label": "Mango",
+    "name": "Mango - single.jpg",
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Mango_-_single.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/mango.webp"
+    ]
+  },
+  {
+    "id": "producto:avena",
+    "label": "Avena",
+    "name": "Rolled oats.jpg",
+    "author": "en:user:Hankwang",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolled_oats.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rolled_oats.jpg",
+    "assets": [
+      "products/avena.webp"
+    ]
+  },
+  {
+    "id": "producto:naranja",
+    "label": "Naranja",
+    "name": "Orange-Fruit-Pieces.jpg",
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "products/naranja.webp"
+    ]
+  },
+  {
+    "id": "producto:pina",
+    "label": "Piña",
+    "name": "Pineapple.jpg",
+    "author": "Renee Comet (Photographer)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pineapple.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pineapple.jpg",
+    "assets": [
+      "products/pina.webp"
+    ]
+  },
+  {
+    "id": "producto:yogur",
+    "label": "Yogur natural",
+    "name": "Plain Yogurt.jpg",
+    "author": "Alabama Extension",
+    "source": "https://commons.wikimedia.org/wiki/File:Plain_Yogurt.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "assets": [
+      "products/yogur.webp"
+    ]
+  },
+  {
+    "id": "producto:pepino",
+    "label": "Pepino",
+    "name": "Sliced Cucumber.jpg",
+    "author": "Jyoti Khadka",
+    "source": "https://commons.wikimedia.org/wiki/File:Sliced_Cucumber.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/pepino.webp"
+    ]
+  },
+  {
+    "id": "producto:fresa",
+    "label": "Frutilla",
+    "name": "Strawberries.jpg",
+    "author": "Brian Prechtel",
+    "source": "https://commons.wikimedia.org/wiki/File:Strawberries.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Strawberries.jpg",
+    "assets": [
+      "products/fresa.webp"
+    ]
+  },
+  {
+    "id": "producto:harina",
+    "label": "Harina de trigo",
+    "name": "Wheat flour.jpg",
+    "author": "Oliwier Brzezinski",
+    "source": "https://commons.wikimedia.org/wiki/File:Wheat_flour.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/harina.webp"
+    ]
+  },
+  {
+    "id": "producto:arveja",
+    "label": "Arveja",
+    "name": "Green peas.jpg",
+    "author": "No machine-readable author provided. Dunemaire assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_peas.jpg",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "assets": [
+      "products/arveja.webp"
+    ]
+  },
+  {
+    "id": "producto:lenteja",
+    "label": "Lenteja seca",
+    "name": "Green lentils.jpg",
+    "author": "Tiia Monto",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_lentils.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "products/lenteja.webp"
+    ]
+  },
+  {
+    "id": "producto:frejol",
+    "label": "Fréjol seco",
+    "name": "Red kidney beans.jpg",
+    "author": "Fumikas Sagisavas",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_kidney_beans.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "assets": [
+      "products/frejol.webp"
+    ]
+  },
+  {
+    "id": "producto:espinaca",
+    "label": "Espinaca",
+    "name": "Spinach leaves.jpg",
+    "author": "Nillerdk",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "assets": [
+      "products/espinaca.webp"
+    ]
+  },
+  {
+    "id": "producto:mora",
+    "label": "Mora",
+    "name": "Blackberry.jpg",
+    "author": "takato marui",
+    "source": "https://commons.wikimedia.org/wiki/File:Blackberry.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "assets": [
+      "products/mora.webp"
+    ]
+  },
+  {
+    "id": "producto:mandarina",
+    "label": "Mandarina",
+    "name": "Mandarin orange.jpg",
+    "author": "Hajia Hijjah",
+    "source": "https://commons.wikimedia.org/wiki/File:Mandarin_orange.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/mandarina.webp"
+    ]
+  },
+  {
+    "id": "producto:quinua",
+    "label": "Quinua",
+    "name": "Quinoa.jpg",
+    "author": "methylsoy",
+    "source": "https://commons.wikimedia.org/wiki/File:Quinoa.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "assets": [
+      "products/quinua.webp"
+    ]
+  },
+  {
+    "id": "producto:queso",
+    "label": "Queso fresco",
+    "name": "Queso fresco.JPG",
+    "author": "Geoff",
+    "source": "https://commons.wikimedia.org/wiki/File:Queso_fresco.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "assets": [
+      "products/queso.webp"
+    ]
+  },
+  {
+    "id": "producto:vegetales_congelados",
+    "label": "Mezcla de verduras",
+    "name": "Mischgemüse.jpg",
+    "author": "Moritz Kremer",
+    "source": "https://commons.wikimedia.org/wiki/File:Mischgem%C3%BCse.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "assets": [
+      "products/vegetales_congelados.webp"
+    ]
+  }
+]
