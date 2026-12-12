@@ -5,6 +5,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -17,6 +19,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.aprovecha.app.R
 
 @Composable
@@ -36,8 +39,11 @@ internal fun MarketHeading(title: String, subtitle: String) {
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(title, Modifier.semantics { heading() }, color = ink,
-                    style = if (expanded) MaterialTheme.typography.displaySmall else MaterialTheme.typography.headlineLarge)
+                val headingStyle = if (expanded) MaterialTheme.typography.displaySmall else MaterialTheme.typography.headlineLarge
+                BasicText(title, Modifier.semantics { heading() },
+                    style = headingStyle.copy(color = ink),
+                    maxLines = if (title.contains(' ')) 2 else 1,
+                    autoSize = TextAutoSize.StepBased(minFontSize = 18.sp, maxFontSize = headingStyle.fontSize))
                 Text(subtitle, style = MaterialTheme.typography.labelLarge, color = ink)
             }
             if (expanded) {
