@@ -84,7 +84,7 @@ fun PlanScreen(
                 }
             }
         }
-        Spacer(Modifier.height(4.dp))
+        remember(meals, book, state.today) { menuText(meals, book, state.today) }?.let { ShareMenu(it) }
         Section("Compra de los próximos 7 días")
         when {
             meals.none { it.key.date in dates && !it.cooked } -> Text("Añade una comida para calcular qué necesitas comprar.")
